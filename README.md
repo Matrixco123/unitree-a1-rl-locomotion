@@ -6,7 +6,7 @@ It started as a technical assignment (terrain-robust sit-to-stand) and grew into
 
 ## Demo
 
-Videos for each terrain (multiple camera angles) are linked here: **[Google Drive link]**
+Videos for each terrain (multiple camera angles) are linked here: https://drive.google.com/drive/folders/1b8TTH8uTZYsqWpDUQsFvzKIiqFhKREyO?usp=sharing&pli=1
 
 ## What it does
 
