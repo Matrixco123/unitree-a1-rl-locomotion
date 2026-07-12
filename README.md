@@ -25,7 +25,9 @@ Videos for each terrain (multiple camera angles) are linked here: https://drive.
 
 **Reward (high level).** Uprightness, support-relative height, and joint progress for standing; velocity tracking plus a phase-clock gait term (for a symmetric trot) and foot-slip / airborne / smoothness penalties for walking.
 
-**Algorithm.** PPO, MLP policy `[256, 256]`, with `target_kl` early stopping.
+**Algorithm.** PPO (on-policy), MLP policy `[256, 256]`, with `target_kl` early stopping and observation normalization (VecNormalize).
+
+**Training budget.** Roughly 1M environment steps for the stand policy and 3–4M for the walking policy (including the vision/stairs stage). PPO is sample-hungry by design, so these are expected on-policy budgets rather than an efficiency claim.
 
 ## The interesting part: debugging
 
