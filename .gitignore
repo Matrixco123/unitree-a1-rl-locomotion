@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+mujoco_env/
+mujoco_rl/
+venv/
+.venv/
+env/
+
+# Trained models & normalization stats (regenerate via training, or share via Drive)
+*.zip
+*.pkl
+checkpoints/
+checkpoints_walk/
+
+# Rendered videos (share via Drive / LinkedIn, not the repo)
+*.mp4
+
+# MuJoCo menagerie assets (download separately, see README)
+mujoco_menagerie-main/
+mujoco-*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
