@@ -1,5 +1,7 @@
 # Unitree A1 RL Locomotion
 
+![Unitree A1 sit-to-stand and walking demo](demo.gif)
+
 Reinforcement learning for a simulated Unitree A1 quadruped in **MuJoCo**, trained with **PPO** (Stable-Baselines3). The robot learns to rise from a sitting position to a stable stand, walk on a velocity command, and climb stairs, across flat, slope, stairs, and rough terrain.
 
 It started as a technical assignment (terrain-robust sit-to-stand) and grew into a full sit → stand → walk → stair-climb pipeline.
@@ -27,7 +29,7 @@ Videos for each terrain (multiple camera angles) are linked here: https://drive.
 
 **Algorithm.** PPO (on-policy), MLP policy `[256, 256]`, with `target_kl` early stopping and observation normalization (VecNormalize).
 
-**Training budget.** Roughly 1M environment steps for the stand policy and 3–4M for the walking policy (including the vision/stairs stage). PPO is sample-hungry by design, so these are expected on-policy budgets rather than an efficiency claim.
+**Training budget.** The final walking policy trained for roughly 6M environment steps, with standing a comparable budget. Across the whole project, including all the retraining after each environment bug above, total steps ran well over 100M — a concrete measure of how costly a wrong environment is. PPO is on-policy and sample-hungry by design, so these are expected budgets.
 
 ## The interesting part: debugging
 
